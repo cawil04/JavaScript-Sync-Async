@@ -1,66 +1,66 @@
-// console.log("First message");
+console.log("First message");
 
-// setTimeout(() => {
-//     console.log("Second message");
-// }, 2000);
+setTimeout(() => {
+    console.log("Second message");
+}, 2000);
 
-// console.log("Third message");
+console.log("Third message");
 
 // exercise two
-// function processStudent(name, callback){
-//     console.log("Student Name: " + name);
+function processStudent(name, callback){
+    console.log("Student Name: " + name);
 
-//     callback();
+    callback();
 
-// }
-// function showMessage(){
-//     console.log("Welcome to JavaScript!");
+}
+function showMessage(){
+    console.log("Welcome to JavaScript!");
 
-// }
-// processStudent("Cawil", showMessage);
+}
+processStudent("Cawil", showMessage);
 
-// exercise three
-// const registration = new Promise((resolve, reject) => {
-//     let isRegistered = true;
+exercise three
+const registration = new Promise((resolve, reject) => {
+    let isRegistered = true;
 
-//     if(isRegistered){
-//         resolve("Student registration successfully!");
+    if(isRegistered){
+        resolve("Student registration successfully!");
 
-//     } else {
-//         reject("Student registration failed!");
+    } else {
+        reject("Student registration failed!");
 
-//     }
+    }
 
-// });
-// registration
-//     .then((message) =>{
-//         console.log(message);
-//     })
-//     .catch((error) => {
-//         console.log(error);
-//     })
+});
+registration
+    .then((message) =>{
+        console.log(message);
+    })
+    .catch((error) => {
+        console.log(error);
+    })
 
 // exercise four
 
-// function getStudent() {
-//     return new Promise((resolve) => {
-//         setTimeout(() => {
-//             resolve({
-//                 name: "Cawil",
-//                 course: "Full Stack Development"
-//             });
-//         }, 2000);
-//     });
-// }
+function getStudent() {
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve({
+                name: "Cawil",
+                course: "Full Stack Development"
+            });
+        }, 2000);
+    });
+}
 
-// async function displayStudent() {
-//     const student = await getStudent();
+async function displayStudent() {
+    const student = await getStudent();
 
-//     console.log("Name: " + student.name);
-//     console.log("Course: " + student.course);
-// }
+    console.log("Name: " + student.name);
+    console.log("Course: " + student.course);
+}
 
-// displayStudent();
+displayStudent();
 
 // exercise five
 
